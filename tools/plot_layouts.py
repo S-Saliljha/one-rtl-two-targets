@@ -37,29 +37,29 @@ def load(c):
         else: other.append(poly); aoth += w*h
     return die, core, rf, other, arf, aoth
 order = ['hazard3', 'pico', 'scr1', 'cv32e40p', 'ibex', 'ibex_latch']
-plt.rcParams.update({'font.family': 'DejaVu Sans', 'font.size': 9})
-fig, axs = plt.subplots(2, 3, figsize=(7.16, 5.2))
+plt.rcParams.update({'font.family': 'serif', 'font.serif': ['Liberation Serif', 'Times New Roman'], 'mathtext.fontset': 'stix', 'font.size': 9, 'pdf.fonttype': 42})
+fig, axs = plt.subplots(2, 3, figsize=(3.5, 3.0))
 L = 330
 stats = {}
 for ax, c in zip(axs.flat, order):
     die, core, rf, other, arf, aoth = load(c)
     stats[c] = (arf, aoth, die)
-    ax.add_patch(plt.Rectangle((die[0], die[1]), die[2]-die[0], die[3]-die[1], fill=False, lw=0.8, ec='#333333'))
-    ax.add_patch(plt.Rectangle((core[0], core[1]), core[2]-core[0], core[3]-core[1], fill=False, lw=0.5, ec='#999999', ls=(0, (3, 2))))
+    ax.add_patch(plt.Rectangle((die[0], die[1]), die[2]-die[0], die[3]-die[1], fill=False, lw=0.5, ec='#333333'))
+    ax.add_patch(plt.Rectangle((core[0], core[1]), core[2]-core[0], core[3]-core[1], fill=False, lw=0.35, ec='#999999', ls=(0, (3, 2))))
     ax.add_collection(PolyCollection(other, facecolors='#c8c8c8', edgecolors='none'))
     ax.add_collection(PolyCollection(rf, facecolors='#1f5fbf', edgecolors='none'))
     ox = (L - die[2]) / 2; oy = (L - die[3]) / 2
     ax.set_xlim(-ox, L - ox); ax.set_ylim(-oy, L - oy); ax.set_aspect('equal'); ax.axis('off')
     pct = 100 * arf / (arf + aoth)
-    ax.set_title(f'{NAME[c]}\n{KGE[c]:.1f} kGE · register file {pct:.0f}%', fontsize=8.5, pad=2)
+    ax.set_title(f'{NAME[c]}\n{KGE[c]:.1f} kGE · RF {pct:.0f}%', fontsize=6.5, pad=1.5)
 # scale bar in first panel
 ax = axs.flat[0]; die = stats['hazard3'][2]
-ax.plot([0, 100], [-12, -12], color='#333333', lw=1.5, clip_on=False)
-ax.text(50, -22, '100 µm', ha='center', va='top', fontsize=7.5, clip_on=False)
+ax.plot([0, 100], [-12, -12], color='#333333', lw=1.0, clip_on=False)
+ax.text(50, -22, '100 µm', ha='center', va='top', fontsize=6, clip_on=False)
 fig.legend(handles=[plt.Rectangle((0,0),1,1,fc='#1f5fbf'), plt.Rectangle((0,0),1,1,fc='#c8c8c8')],
-           labels=['register-file storage cells (incl. latch clock gates)', 'all other standard cells'],
-           loc='lower center', ncol=2, frameon=False, fontsize=8)
-plt.subplots_adjust(left=0.01, right=0.99, top=0.93, bottom=0.07, wspace=0.04, hspace=0.18)
+           labels=['register-file (RF) storage cells, incl. latch clock gates', 'other cells'],
+           loc='lower center', ncol=2, frameon=False, fontsize=6, handlelength=1.2, columnspacing=1.0)
+plt.subplots_adjust(left=0.01, right=0.99, top=0.92, bottom=0.08, wspace=0.04, hspace=0.22)
 for ext in ('png', 'pdf', 'svg'):
     fig.savefig(f'fig_layouts.{ext}', dpi=300 if ext == 'png' else None, facecolor='white')
 for c, (arf, aoth, die) in stats.items():
