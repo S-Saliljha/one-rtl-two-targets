@@ -1,0 +1,3 @@
+variant,period_ns,setup_wns_ns,std_cell_area_um2,activity_power_mw,energy_per_iter_uj,drc_clean,gl_coremark_ok,gl_ticks
+cve2,2.5,0.000,44794,17.85,17.06,True,True,764586
+cve2_auto,2.5,0.019,43125,16.43,15.70,True,True,764586

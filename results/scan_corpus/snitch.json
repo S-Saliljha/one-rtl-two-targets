@@ -1,0 +1,59 @@
+[
+ {
+  "rule": "R1",
+  "kind": "array",
+  "path": "snitch.i_i2f_queue.fifo_i.mem_q",
+  "entries": 16,
+  "entry_bits": 32,
+  "bits": 512,
+  "decl": "packed",
+  "reset": true,
+  "async_reset": true,
+  "write_blocks": 1,
+  "lutram_inferable": false,
+  "blockers": [
+   "declared as a packed vector",
+   "reset in the write block",
+   "written with constant indices only"
+  ],
+  "decl_loc": "SourceLocation(67, 2859)"
+ },
+ {
+  "rule": "R1",
+  "kind": "array",
+  "path": "snitch.i_f2i_queue.fifo_i.mem_q",
+  "entries": 16,
+  "entry_bits": 32,
+  "bits": 512,
+  "decl": "packed",
+  "reset": true,
+  "async_reset": true,
+  "write_blocks": 1,
+  "lutram_inferable": false,
+  "blockers": [
+   "declared as a packed vector",
+   "reset in the write block",
+   "written with constant indices only"
+  ],
+  "decl_loc": "SourceLocation(67, 2859)"
+ },
+ {
+  "rule": "R1",
+  "kind": "array",
+  "path": "snitch.i_snitch_regfile.mem",
+  "entries": 32,
+  "entry_bits": 32,
+  "bits": 1024,
+  "decl": "packed",
+  "reset": true,
+  "async_reset": true,
+  "write_blocks": 1,
+  "lutram_inferable": false,
+  "blockers": [
+   "declared as a packed vector",
+   "reset in the write block",
+   "written with constant indices only"
+  ],
+  "decl_loc": "SourceLocation(6, 1094)"
+ }
+]

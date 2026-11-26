@@ -1,0 +1,59 @@
+[
+ {
+  "rule": "R1",
+  "kind": "array",
+  "path": "scr1_syn_top.core.i_pipe_top.i_pipe_ifu.q_data",
+  "entries": 4,
+  "entry_bits": 16,
+  "bits": 64,
+  "decl": "unpacked",
+  "reset": true,
+  "async_reset": true,
+  "write_blocks": 1,
+  "lutram_inferable": false,
+  "blockers": [
+   "reset in the write block"
+  ],
+  "decl_loc": "SourceLocation(537, 7827)"
+ },
+ {
+  "rule": "R1",
+  "kind": "array",
+  "path": "scr1_syn_top.core.i_pipe_top.i_pipe_mprf.mprf_int",
+  "entries": 31,
+  "entry_bits": 32,
+  "bits": 992,
+  "decl": "packed",
+  "reset": true,
+  "async_reset": true,
+  "write_blocks": 1,
+  "lutram_inferable": false,
+  "blockers": [
+   "declared as a packed vector",
+   "reset in the write block"
+  ],
+  "decl_loc": "SourceLocation(615, 2807)"
+ },
+ {
+  "rule": "R4",
+  "kind": "multiplier",
+  "loc": "SourceLocation(417, 18472)",
+  "width": 64
+ },
+ {
+  "rule": "R6",
+  "kind": "fetch_depth",
+  "path": "scr1_syn_top.core.i_pipe_top.i_pipe_ifu",
+  "param": "SCR1_IFU_Q_SIZE_WORD",
+  "value": "2",
+  "localparam": true
+ },
+ {
+  "rule": "R6",
+  "kind": "fetch_depth",
+  "path": "scr1_syn_top.core.i_pipe_top.i_pipe_ifu",
+  "param": "SCR1_IFU_Q_SIZE_HALF",
+  "value": "4",
+  "localparam": true
+ }
+]

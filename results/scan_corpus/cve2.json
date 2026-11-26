@@ -1,0 +1,70 @@
+[
+ {
+  "rule": "R1",
+  "kind": "array",
+  "path": "cve2_top.u_cve2_core.register_file_i.rf_reg_q",
+  "entries": 31,
+  "entry_bits": 32,
+  "bits": 992,
+  "decl": "packed",
+  "reset": true,
+  "async_reset": true,
+  "write_blocks": 31,
+  "lutram_inferable": false,
+  "blockers": [
+   "declared as a packed vector",
+   "reset in the write block",
+   "written from 31 separate always blocks (one per entry)",
+   "written with constant indices only"
+  ],
+  "decl_loc": "SourceLocation(116, 1597)"
+ },
+ {
+  "rule": "R1",
+  "kind": "generate_bank",
+  "path": "cve2_top.u_cve2_core.cs_registers_i.gen_cntrs[*].gen_imp.mcounters_variable_i.counter_q",
+  "entries": 10,
+  "entry_bits": 40,
+  "bits": 400,
+  "reset": true,
+  "lutram_inferable": false,
+  "blockers": [
+   "separate registers in a generate loop, not an array"
+  ]
+ },
+ {
+  "rule": "R3",
+  "kind": "clock_gate",
+  "path": "cve2_top.core_clock_gate_i (cve2_clock_gate)"
+ },
+ {
+  "rule": "R4",
+  "kind": "multiplier",
+  "loc": "SourceLocation(62, 8582)",
+  "width": 35
+ },
+ {
+  "rule": "R6",
+  "kind": "fetch_depth",
+  "path": "cve2_top.u_cve2_core.if_stage_i.prefetch_buffer_i",
+  "param": "NUM_REQS",
+  "value": "32'd2",
+  "localparam": true
+ },
+ {
+  "rule": "R6",
+  "kind": "fetch_depth",
+  "path": "cve2_top.u_cve2_core.if_stage_i.prefetch_buffer_i.fifo_i",
+  "param": "NUM_REQS",
+  "value": "32'd2",
+  "localparam": false
+ },
+ {
+  "rule": "R6",
+  "kind": "fetch_depth",
+  "path": "cve2_top.u_cve2_core.if_stage_i.prefetch_buffer_i.fifo_i",
+  "param": "DEPTH",
+  "value": "32'd3",
+  "localparam": true
+ }
+]

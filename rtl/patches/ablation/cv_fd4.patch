@@ -1,0 +1,11 @@
+--- a/cv32e40p_prefetch_buffer.sv
++++ b/cv32e40p_prefetch_buffer.sv
+@@ -57,7 +57,7 @@
+   // FIFO_DEPTH controls also the number of outstanding memory requests
+   // FIFO_DEPTH must be greater than 1 to respect assertion in prefetch controller
+   // FIFO_DEPTH must be a power of 2 (because of the FIFO implementation)
+-  localparam FIFO_DEPTH                     = 2; //must be greater or equal to 2 //Set at least to 3 to avoid stalls compared to the master branch
++  localparam FIFO_DEPTH                     = 4; //must be greater or equal to 2 //Set at least to 3 to avoid stalls compared to the master branch
+   localparam int unsigned FIFO_ADDR_DEPTH = $clog2(FIFO_DEPTH);
+ 
+   // Transaction request (between cv32e40p_prefetch_controller and cv32e40p_obi_interface)

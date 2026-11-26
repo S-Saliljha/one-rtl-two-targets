@@ -1,0 +1,10 @@
+ibex Total ticks      : 11584502 i: L=6 I=1 Q=64 acc=3087305 stall=0 mean_out=1.322 busy=9895155 max_out=2 
+cv32e40p Total ticks      : 11101202 i: L=6 I=1 Q=64 acc=2998630 stall=0 mean_out=1.340 busy=8996136 max_out=2 
+scr1 Total ticks      : 11704530 i: L=6 I=1 Q=64 acc=3022054 stall=0 mean_out=1.281 busy=9507153 max_out=4 
+ibex_nr1 Total ticks      : 19277181 i: L=6 I=1 Q=64 acc=2774401 stall=0 mean_out=0.714 busy=13872005 max_out=1 
+ibex_nr4 Total ticks      : 9015933 i: L=6 I=1 Q=64 acc=3580092 stall=0 mean_out=1.969 busy=8011674 max_out=4 
+cv_fd4 Total ticks      : 7549700 i: L=6 I=1 Q=64 acc=3447226 stall=0 mean_out=2.264 busy=6895744 max_out=4 
+scr1_q1 Total ticks      : 18101702 i: L=6 I=1 Q=64 acc=2797829 stall=0 mean_out=0.767 busy=13092244 max_out=2 
+cv_fd8 Total ticks      : 6419818 i: L=6 I=1 Q=64 acc=4286612 stall=0 mean_out=3.311 busy=6071320 max_out=6 
+scr1_q4 Total ticks      : 8918960 i: L=6 I=1 Q=64 acc=3470657 stall=0 mean_out=1.929 busy=7664610 max_out=6 
+REBUILD_DONE

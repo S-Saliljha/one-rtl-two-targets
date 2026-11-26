@@ -1,0 +1,22 @@
+--- a/src/includes/scr1_arch_description.svh
++++ b/src/includes/scr1_arch_description.svh
+@@ -136,7 +136,7 @@
+ //`define SCR1_NEW_PC_REG             // enable register in IFU for New_PC value
+ `define SCR1_FAST_MUL               // enable fast one-cycle multiplication, otherwise multiplication takes 32 cycles
+ //`define SCR1_CLKCTRL_EN             // enable global clock gating
+-`define SCR1_MPRF_RST_EN            // enable reset for MPRF
++//`define SCR1_MPRF_RST_EN            // enable reset for MPRF
+ `define SCR1_MCOUNTEN_EN            // enable custom MCOUNTEN CSR for counter control
+ 
+ // Uncore options
+--- a/src/core/pipeline/scr1_pipe_mprf.sv
++++ b/src/core/pipeline/scr1_pipe_mprf.sv
+@@ -60,7 +60,7 @@
+ logic   [`SCR1_XLEN-1:0]    mprf_int2  [1:`SCR1_MPRF_SIZE-1];
+  `endif
+ `else  // distributed logic implementation
+-type_scr1_mprf_v [1:`SCR1_MPRF_SIZE-1]                  mprf_int;
++logic [`SCR1_XLEN-1:0]                                  mprf_int [1:`SCR1_MPRF_SIZE-1];
+ `endif
+ 
+ //------------------------------------------------------------------------------

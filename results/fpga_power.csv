@@ -1,0 +1,8 @@
+core,period_ns,power_dynamic_w,power_total_w,confidence,nets_matched
+hazard3,20.0,0.015,0.118,High,62%   (1950/3138)
+ibex,20.0,0.019,0.122,High,73%   (4331/5929)
+cv32e40p,20.0,0.023,0.126,High,62%   (5320/8637)
+scr1,20.0,0.018,0.121,High,70%   (3961/5630)
+ibex_fpgarf,20.0,0.019,0.122,High,75%   (3198/4262)
+scr1_lutrf,20.0,0.014,0.117,High,82%   (3214/3903)
+pico,20.0,0.010,0.112,High,59%   (1951/3328)

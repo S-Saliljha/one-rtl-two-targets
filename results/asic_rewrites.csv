@@ -1,0 +1,3 @@
+variant,period_ns,setup_wns_ns,std_cell_area_um2,area_change_pct,activity_power_mw,power_change_pct,energy_per_iter_uj,drc_clean,gl_coremark_ok
+cv32e40p_lvt,2.5,0.065,54781,18.7,20.73,34.7,16.08,True,True
+scr1_auto,2.5,0.016,40233,-4.4,12.30,-11.1,11.24,True,True

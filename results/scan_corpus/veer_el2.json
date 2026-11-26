@@ -1,0 +1,118 @@
+[
+ {
+  "rule": "R1",
+  "kind": "generate_bank",
+  "path": "el2_veer.ifu.bpred.bp.retstack[*].rets_ff.gen_ff.genblock.dff.genblock.dffs.dout",
+  "entries": 8,
+  "entry_bits": 32,
+  "bits": 256,
+  "reset": true,
+  "lutram_inferable": false,
+  "blockers": [
+   "separate registers in a generate loop, not an array"
+  ]
+ },
+ {
+  "rule": "R1",
+  "kind": "generate_bank",
+  "path": "el2_veer.ifu.bpred.bp.genblk4.BTB_FLOPS[*].btb_bank0_way0.gen_ff.genblock.dff.genblock.dffs.dout",
+  "entries": 256,
+  "entry_bits": 22,
+  "bits": 5632,
+  "reset": true,
+  "lutram_inferable": false,
+  "blockers": [
+   "separate registers in a generate loop, not an array"
+  ]
+ },
+ {
+  "rule": "R1",
+  "kind": "generate_bank",
+  "path": "el2_veer.ifu.bpred.bp.genblk4.BTB_FLOPS[*].btb_bank0_way1.gen_ff.genblock.dff.genblock.dffs.dout",
+  "entries": 256,
+  "entry_bits": 22,
+  "bits": 5632,
+  "reset": true,
+  "lutram_inferable": false,
+  "blockers": [
+   "separate registers in a generate loop, not an array"
+  ]
+ },
+ {
+  "rule": "R1",
+  "kind": "generate_bank",
+  "path": "el2_veer.ifu.mem_ctl.wr_flop[*].byp_data_0_ff.gen_ff.genblock.dff.genblock.dffs.dout",
+  "entries": 8,
+  "entry_bits": 32,
+  "bits": 256,
+  "reset": true,
+  "lutram_inferable": false,
+  "blockers": [
+   "separate registers in a generate loop, not an array"
+  ]
+ },
+ {
+  "rule": "R1",
+  "kind": "generate_bank",
+  "path": "el2_veer.ifu.mem_ctl.wr_flop[*].byp_data_1_ff.gen_ff.genblock.dff.genblock.dffs.dout",
+  "entries": 8,
+  "entry_bits": 32,
+  "bits": 256,
+  "reset": true,
+  "lutram_inferable": false,
+  "blockers": [
+   "separate registers in a generate loop, not an array"
+  ]
+ },
+ {
+  "rule": "R1",
+  "kind": "generate_bank",
+  "path": "el2_veer.dec.tlu.pmp.gen_pmpcfg_ff[*].pmpcfg_ff.gen_ff.genblock.dff.genblock.dffs.dout",
+  "entries": 16,
+  "entry_bits": 8,
+  "bits": 128,
+  "reset": true,
+  "lutram_inferable": false,
+  "blockers": [
+   "separate registers in a generate loop, not an array"
+  ]
+ },
+ {
+  "rule": "R1",
+  "kind": "generate_bank",
+  "path": "el2_veer.dec.tlu.pmp.gen_pmpaddr_ff[*].pmpaddr_ff.gen_ff.genblock.dff.genblock.dffs.dout",
+  "entries": 16,
+  "entry_bits": 30,
+  "bits": 480,
+  "reset": true,
+  "lutram_inferable": false,
+  "blockers": [
+   "separate registers in a generate loop, not an array"
+  ]
+ },
+ {
+  "rule": "R1",
+  "kind": "generate_bank",
+  "path": "el2_veer.dec.arf.gpr[*].gprff.gen_ff.genblock.dff.genblock.dffs.dout",
+  "entries": 31,
+  "entry_bits": 32,
+  "bits": 992,
+  "reset": true,
+  "lutram_inferable": false,
+  "blockers": [
+   "separate registers in a generate loop, not an array"
+  ]
+ },
+ {
+  "rule": "R4",
+  "kind": "multiplier",
+  "loc": "SourceLocation(13, 12773)",
+  "width": 32
+ },
+ {
+  "rule": "R4",
+  "kind": "multiplier",
+  "loc": "SourceLocation(6, 5389)",
+  "width": 66
+ }
+]

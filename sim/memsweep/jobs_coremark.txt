@@ -1,0 +1,147 @@
+ibex base ibex +L=1 +I=1
+ibex base ibex +L=2 +I=1
+ibex base ibex +L=2 +I=2
+ibex base ibex +L=3 +I=1
+ibex base ibex +L=3 +I=2
+ibex base ibex +L=3 +I=3
+ibex base ibex +L=4 +I=1
+ibex base ibex +L=4 +I=2
+ibex base ibex +L=4 +I=3
+ibex base ibex +L=4 +I=4
+ibex base ibex +L=5 +I=1
+ibex base ibex +L=5 +I=2
+ibex base ibex +L=5 +I=3
+ibex base ibex +L=5 +I=4
+ibex base ibex +L=5 +I=5
+ibex base ibex +L=6 +I=1
+ibex base ibex +L=6 +I=2
+ibex base ibex +L=6 +I=3
+ibex base ibex +L=6 +I=4
+ibex base ibex +L=6 +I=5
+ibex base ibex +L=6 +I=6
+cv32e40p base cv32e40p +L=1 +I=1
+cv32e40p base cv32e40p +L=2 +I=1
+cv32e40p base cv32e40p +L=2 +I=2
+cv32e40p base cv32e40p +L=3 +I=1
+cv32e40p base cv32e40p +L=3 +I=2
+cv32e40p base cv32e40p +L=3 +I=3
+cv32e40p base cv32e40p +L=4 +I=1
+cv32e40p base cv32e40p +L=4 +I=2
+cv32e40p base cv32e40p +L=4 +I=3
+cv32e40p base cv32e40p +L=4 +I=4
+cv32e40p base cv32e40p +L=5 +I=1
+cv32e40p base cv32e40p +L=5 +I=2
+cv32e40p base cv32e40p +L=5 +I=3
+cv32e40p base cv32e40p +L=5 +I=4
+cv32e40p base cv32e40p +L=5 +I=5
+cv32e40p base cv32e40p +L=6 +I=1
+cv32e40p base cv32e40p +L=6 +I=2
+cv32e40p base cv32e40p +L=6 +I=3
+cv32e40p base cv32e40p +L=6 +I=4
+cv32e40p base cv32e40p +L=6 +I=5
+cv32e40p base cv32e40p +L=6 +I=6
+scr1 base scr1 +L=1 +I=1
+scr1 base scr1 +L=2 +I=1
+scr1 base scr1 +L=2 +I=2
+scr1 base scr1 +L=3 +I=1
+scr1 base scr1 +L=3 +I=2
+scr1 base scr1 +L=3 +I=3
+scr1 base scr1 +L=4 +I=1
+scr1 base scr1 +L=4 +I=2
+scr1 base scr1 +L=4 +I=3
+scr1 base scr1 +L=4 +I=4
+scr1 base scr1 +L=5 +I=1
+scr1 base scr1 +L=5 +I=2
+scr1 base scr1 +L=5 +I=3
+scr1 base scr1 +L=5 +I=4
+scr1 base scr1 +L=5 +I=5
+scr1 base scr1 +L=6 +I=1
+scr1 base scr1 +L=6 +I=2
+scr1 base scr1 +L=6 +I=3
+scr1 base scr1 +L=6 +I=4
+scr1 base scr1 +L=6 +I=5
+scr1 base scr1 +L=6 +I=6
+ibex ibex_nr1 ibex_nr1 +L=1 +I=1
+ibex ibex_nr1 ibex_nr1 +L=2 +I=1
+ibex ibex_nr1 ibex_nr1 +L=3 +I=1
+ibex ibex_nr1 ibex_nr1 +L=4 +I=1
+ibex ibex_nr1 ibex_nr1 +L=5 +I=1
+ibex ibex_nr1 ibex_nr1 +L=6 +I=1
+ibex ibex_nr4 ibex_nr4 +L=1 +I=1
+ibex ibex_nr4 ibex_nr4 +L=2 +I=1
+ibex ibex_nr4 ibex_nr4 +L=3 +I=1
+ibex ibex_nr4 ibex_nr4 +L=4 +I=1
+ibex ibex_nr4 ibex_nr4 +L=5 +I=1
+ibex ibex_nr4 ibex_nr4 +L=6 +I=1
+cv32e40p cv_fd4 cv32e40p_fd4 +L=1 +I=1
+cv32e40p cv_fd4 cv32e40p_fd4 +L=2 +I=1
+cv32e40p cv_fd4 cv32e40p_fd4 +L=3 +I=1
+cv32e40p cv_fd4 cv32e40p_fd4 +L=4 +I=1
+cv32e40p cv_fd4 cv32e40p_fd4 +L=5 +I=1
+cv32e40p cv_fd4 cv32e40p_fd4 +L=6 +I=1
+cv32e40p cv_fd8 cv32e40p_fd8 +L=1 +I=1
+cv32e40p cv_fd8 cv32e40p_fd8 +L=2 +I=1
+cv32e40p cv_fd8 cv32e40p_fd8 +L=3 +I=1
+cv32e40p cv_fd8 cv32e40p_fd8 +L=4 +I=1
+cv32e40p cv_fd8 cv32e40p_fd8 +L=5 +I=1
+cv32e40p cv_fd8 cv32e40p_fd8 +L=6 +I=1
+scr1 scr1_q1 scr1_q1 +L=1 +I=1
+scr1 scr1_q1 scr1_q1 +L=2 +I=1
+scr1 scr1_q1 scr1_q1 +L=3 +I=1
+scr1 scr1_q1 scr1_q1 +L=4 +I=1
+scr1 scr1_q1 scr1_q1 +L=5 +I=1
+scr1 scr1_q1 scr1_q1 +L=6 +I=1
+scr1 scr1_q4 scr1_q4 +L=1 +I=1
+scr1 scr1_q4 scr1_q4 +L=2 +I=1
+scr1 scr1_q4 scr1_q4 +L=3 +I=1
+scr1 scr1_q4 scr1_q4 +L=4 +I=1
+scr1 scr1_q4 scr1_q4 +L=5 +I=1
+scr1 scr1_q4 scr1_q4 +L=6 +I=1
+ibex iso_instr ibex +iL=2 +iI=1 +dL=1 +dI=1
+ibex iso_data ibex +iL=1 +iI=1 +dL=2 +dI=1
+ibex iso_instr ibex +iL=2 +iI=2 +dL=1 +dI=1
+ibex iso_data ibex +iL=1 +iI=1 +dL=2 +dI=2
+ibex iso_instr ibex +iL=3 +iI=1 +dL=1 +dI=1
+ibex iso_data ibex +iL=1 +iI=1 +dL=3 +dI=1
+ibex iso_instr ibex +iL=3 +iI=3 +dL=1 +dI=1
+ibex iso_data ibex +iL=1 +iI=1 +dL=3 +dI=3
+ibex iso_instr ibex +iL=4 +iI=1 +dL=1 +dI=1
+ibex iso_data ibex +iL=1 +iI=1 +dL=4 +dI=1
+ibex iso_instr ibex +iL=4 +iI=4 +dL=1 +dI=1
+ibex iso_data ibex +iL=1 +iI=1 +dL=4 +dI=4
+ibex iso_instr ibex +iL=6 +iI=1 +dL=1 +dI=1
+ibex iso_data ibex +iL=1 +iI=1 +dL=6 +dI=1
+ibex iso_instr ibex +iL=6 +iI=6 +dL=1 +dI=1
+ibex iso_data ibex +iL=1 +iI=1 +dL=6 +dI=6
+cv32e40p iso_instr cv32e40p +iL=2 +iI=1 +dL=1 +dI=1
+cv32e40p iso_data cv32e40p +iL=1 +iI=1 +dL=2 +dI=1
+cv32e40p iso_instr cv32e40p +iL=2 +iI=2 +dL=1 +dI=1
+cv32e40p iso_data cv32e40p +iL=1 +iI=1 +dL=2 +dI=2
+cv32e40p iso_instr cv32e40p +iL=3 +iI=1 +dL=1 +dI=1
+cv32e40p iso_data cv32e40p +iL=1 +iI=1 +dL=3 +dI=1
+cv32e40p iso_instr cv32e40p +iL=3 +iI=3 +dL=1 +dI=1
+cv32e40p iso_data cv32e40p +iL=1 +iI=1 +dL=3 +dI=3
+cv32e40p iso_instr cv32e40p +iL=4 +iI=1 +dL=1 +dI=1
+cv32e40p iso_data cv32e40p +iL=1 +iI=1 +dL=4 +dI=1
+cv32e40p iso_instr cv32e40p +iL=4 +iI=4 +dL=1 +dI=1
+cv32e40p iso_data cv32e40p +iL=1 +iI=1 +dL=4 +dI=4
+cv32e40p iso_instr cv32e40p +iL=6 +iI=1 +dL=1 +dI=1
+cv32e40p iso_data cv32e40p +iL=1 +iI=1 +dL=6 +dI=1
+cv32e40p iso_instr cv32e40p +iL=6 +iI=6 +dL=1 +dI=1
+cv32e40p iso_data cv32e40p +iL=1 +iI=1 +dL=6 +dI=6
+scr1 iso_instr scr1 +iL=2 +iI=1 +dL=1 +dI=1
+scr1 iso_data scr1 +iL=1 +iI=1 +dL=2 +dI=1
+scr1 iso_instr scr1 +iL=2 +iI=2 +dL=1 +dI=1
+scr1 iso_data scr1 +iL=1 +iI=1 +dL=2 +dI=2
+scr1 iso_instr scr1 +iL=3 +iI=1 +dL=1 +dI=1
+scr1 iso_data scr1 +iL=1 +iI=1 +dL=3 +dI=1
+scr1 iso_instr scr1 +iL=3 +iI=3 +dL=1 +dI=1
+scr1 iso_data scr1 +iL=1 +iI=1 +dL=3 +dI=3
+scr1 iso_instr scr1 +iL=4 +iI=1 +dL=1 +dI=1
+scr1 iso_data scr1 +iL=1 +iI=1 +dL=4 +dI=1
+scr1 iso_instr scr1 +iL=4 +iI=4 +dL=1 +dI=1
+scr1 iso_data scr1 +iL=1 +iI=1 +dL=4 +dI=4
+scr1 iso_instr scr1 +iL=6 +iI=1 +dL=1 +dI=1
+scr1 iso_data scr1 +iL=1 +iI=1 +dL=6 +dI=1
+scr1 iso_instr scr1 +iL=6 +iI=6 +dL=1 +dI=1
+scr1 iso_data scr1 +iL=1 +iI=1 +dL=6 +dI=6

@@ -1,0 +1,97 @@
+[
+ {
+  "rule": "R1",
+  "kind": "array",
+  "path": "riscv_core.u_frontend.u_npc.BRANCH_PREDICTION.ras_stack_q",
+  "entries": 8,
+  "entry_bits": 32,
+  "bits": 256,
+  "decl": "unpacked",
+  "reset": true,
+  "async_reset": true,
+  "write_blocks": 1,
+  "lutram_inferable": false,
+  "blockers": [
+   "reset in the write block"
+  ],
+  "decl_loc": "SourceLocation(962, 3644)"
+ },
+ {
+  "rule": "R1",
+  "kind": "array",
+  "path": "riscv_core.u_frontend.u_npc.BRANCH_PREDICTION.bht_sat_q",
+  "entries": 512,
+  "entry_bits": 2,
+  "bits": 1024,
+  "decl": "unpacked",
+  "reset": true,
+  "async_reset": true,
+  "write_blocks": 1,
+  "lutram_inferable": false,
+  "blockers": [
+   "reset in the write block"
+  ],
+  "decl_loc": "SourceLocation(962, 6985)"
+ },
+ {
+  "rule": "R1",
+  "kind": "array",
+  "path": "riscv_core.u_frontend.u_npc.BRANCH_PREDICTION.btb_pc_q",
+  "entries": 32,
+  "entry_bits": 32,
+  "bits": 1024,
+  "decl": "unpacked",
+  "reset": true,
+  "async_reset": true,
+  "write_blocks": 1,
+  "lutram_inferable": false,
+  "blockers": [
+   "reset in the write block"
+  ],
+  "decl_loc": "SourceLocation(962, 7966)"
+ },
+ {
+  "rule": "R1",
+  "kind": "array",
+  "path": "riscv_core.u_frontend.u_npc.BRANCH_PREDICTION.btb_target_q",
+  "entries": 32,
+  "entry_bits": 32,
+  "bits": 1024,
+  "decl": "unpacked",
+  "reset": true,
+  "async_reset": true,
+  "write_blocks": 1,
+  "lutram_inferable": false,
+  "blockers": [
+   "reset in the write block"
+  ],
+  "decl_loc": "SourceLocation(962, 8009)"
+ },
+ {
+  "rule": "R1",
+  "kind": "named_bank",
+  "path": "riscv_core.u_issue.u_regfile.REGFILE.reg_r#_q",
+  "entries": 31,
+  "entry_bits": 32,
+  "bits": 992,
+  "reset": true,
+  "lutram_inferable": false,
+  "blockers": [
+   "separately named registers, not an array"
+  ]
+ },
+ {
+  "rule": "R4",
+  "kind": "multiplier",
+  "loc": "SourceLocation(866, 3929)",
+  "width": 65
+ },
+ {
+  "rule": "R6",
+  "kind": "fetch_depth",
+  "path": "riscv_core.u_frontend.u_decode.genblk1.u_fifo",
+  "param": "DEPTH",
+  "value": "2",
+  "localparam": false
+ }
+]

@@ -1,0 +1,19 @@
+core,set,main_register_file_style,detected_v1,detected_v2,already_lutram_ready,rewrite,rewrite_result,formal,yosys_xilinx_after,author_fpga_variant
+picorv32,original,array no reset,yes,yes,yes,none needed,,,,no
+ibex,original,generate bank of flops,yes,yes,no,hand (ibex_fpgarf),FPGA LUT -20% FF -53%,,,yes (RegFileFPGA)
+hazard3,original,array no reset,yes,yes,yes,none needed,,,,no
+cv32e40p,original,2-write-port per-entry array,yes,yes,no,R1b (LVT),LUT -22% FF -46% power -26%,proven,,no
+scr1,original,packed array with reset,yes,yes,no,R1a,LUT -21% FF -61% Fmax +25%,proven,,yes (SCR1_MPRF_RAM for Intel)
+cve2,original,per-entry flops with reset,yes,yes,no,R1c template,LUT -13% FF -43% power 18->13 mW,proven (3 configs),,no
+serv,original,bit-serial RAM,yes,yes,yes,none needed (correctly untouched),,,,no
+cv32e40x,new,per-entry array with reset,yes*,yes,no,R1c general,"992 FF + ~760 LUT -> 12 RAM32M + 65 LUT6",proven (RV32I and RV32E),12 RAM32M,no
+cv32e40s,new,per-entry array with ECC reset value,yes,yes,no,refused (non-zero reset value; reg 0 written by dummy instructions),correct refusal (security core),,,no
+darkriscv,new,array no reset,yes,yes,yes,none needed,,,,yes (ram_style)
+biriscv,new,31 separately named registers,NO,yes (named_bank),no,no rewriter for this style,,,,yes (SUPPORT_REGFILE_XILINX)
+ultraembedded riscv,new,31 separately named registers,NO,yes (named_bank),no,no rewriter for this style,,,,yes (SUPPORT_REGFILE_XILINX)
+kronos,new,array no reset,yes,yes,yes,none needed,,,,yes (ramstyle)
+steel,new,array no reset,yes,yes,yes,none needed,,,,no
+snitch,new,packed array with reset written in for loops,yes,yes,no,R1a v1 applied but useless -> refused in v2; R1c general applied,"R1a: no LUT RAM (ECP5 LUT4 3624->9916); R1c: 16 RAM32M + 97 LUT6 instead of 992 FF + 1112 LUT",R1a and R1c proven,16 RAM32M,yes (snitch_regfile_fpga = banks + live-value table)
+cva5,new,FPGA-native LUT RAM banks,yes,yes,yes,none needed,,,,yes (designed for FPGA)
+veer_el2,new,generate bank of library flop cells (rvdffe),NO,yes (generate_bank),no,no rewriter for library-cell banks,,,,yes (RV_FPGA_OPTIMIZE)
+vexriscv,new,(Verilog is generated from SpinalHDL; not in repository),not scanned,not scanned,,,,,,

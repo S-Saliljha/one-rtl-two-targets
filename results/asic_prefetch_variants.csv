@@ -1,0 +1,5 @@
+variant,period_ns,setup_wns_ns,std_cell_area_um2,area_change_pct,activity_power_mw,power_change_pct,drc_clean,unrouted_nets,gl_coremark_ok
+cv32e40p_fd4,2.5,0.022,47147,2.2,15.64,1.6,True,0,True
+cv32e40p_fd8,2.5,0.028,48511,5.1,16.78,9.0,True,0,True
+ibex_nr4,2.5,0.027,36741,1.8,15.06,2.4,True,0,True
+scr1_q4,2.5,0.036,43405,3.1,14.38,4.0,True,0,True

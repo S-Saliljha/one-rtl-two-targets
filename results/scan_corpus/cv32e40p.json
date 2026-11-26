@@ -1,0 +1,145 @@
+[
+ {
+  "rule": "R1",
+  "kind": "array",
+  "path": "cv32e40p_core.id_stage_i.register_file_i.mem",
+  "entries": 32,
+  "entry_bits": 32,
+  "bits": 1024,
+  "decl": "packed",
+  "reset": true,
+  "async_reset": true,
+  "write_blocks": 32,
+  "lutram_inferable": false,
+  "blockers": [
+   "declared as a packed vector",
+   "reset in the write block",
+   "written from 32 separate always blocks (one per entry)",
+   "written with constant indices only"
+  ],
+  "decl_loc": "SourceLocation(26, 3356)"
+ },
+ {
+  "rule": "R1",
+  "kind": "array",
+  "path": "cv32e40p_core.cs_registers_i.mhpmcounter_q",
+  "entries": 32,
+  "entry_bits": 64,
+  "bits": 2048,
+  "decl": "packed",
+  "reset": true,
+  "async_reset": true,
+  "write_blocks": 3,
+  "lutram_inferable": false,
+  "blockers": [
+   "declared as a packed vector",
+   "reset in the write block",
+   "written from 3 separate always blocks (one per entry)"
+  ],
+  "decl_loc": "SourceLocation(18, 9082)"
+ },
+ {
+  "rule": "R1",
+  "kind": "array",
+  "path": "cv32e40p_core.cs_registers_i.mhpmevent_q",
+  "entries": 32,
+  "entry_bits": 32,
+  "bits": 1024,
+  "decl": "packed",
+  "reset": true,
+  "async_reset": true,
+  "write_blocks": 1,
+  "lutram_inferable": false,
+  "blockers": [
+   "declared as a packed vector",
+   "reset in the write block",
+   "written with constant indices only"
+  ],
+  "decl_loc": "SourceLocation(18, 9143)"
+ },
+ {
+  "rule": "R3",
+  "kind": "clock_gate",
+  "path": "cv32e40p_core.sleep_unit_i.core_clock_gate_i (cv32e40p_clock_gate)"
+ },
+ {
+  "rule": "R4",
+  "kind": "multiplier",
+  "loc": "SourceLocation(60, 10890)",
+  "width": 34
+ },
+ {
+  "rule": "R4",
+  "kind": "multiplier",
+  "loc": "SourceLocation(60, 10975)",
+  "width": 34
+ },
+ {
+  "rule": "R4",
+  "kind": "multiplier",
+  "loc": "SourceLocation(60, 4356)",
+  "width": 34
+ },
+ {
+  "rule": "R4",
+  "kind": "multiplier",
+  "loc": "SourceLocation(60, 8047)",
+  "width": 32
+ },
+ {
+  "rule": "R4",
+  "kind": "multiplier",
+  "loc": "SourceLocation(60, 9659)",
+  "width": 18
+ },
+ {
+  "rule": "R4",
+  "kind": "multiplier",
+  "loc": "SourceLocation(60, 9741)",
+  "width": 18
+ },
+ {
+  "rule": "R4",
+  "kind": "multiplier",
+  "loc": "SourceLocation(60, 9823)",
+  "width": 18
+ },
+ {
+  "rule": "R4",
+  "kind": "multiplier",
+  "loc": "SourceLocation(60, 9905)",
+  "width": 18
+ },
+ {
+  "rule": "R6",
+  "kind": "fetch_depth",
+  "path": "cv32e40p_core.if_stage_i.prefetch_buffer_i",
+  "param": "FIFO_DEPTH",
+  "value": "2",
+  "localparam": true
+ },
+ {
+  "rule": "R6",
+  "kind": "fetch_depth",
+  "path": "cv32e40p_core.if_stage_i.prefetch_buffer_i",
+  "param": "FIFO_ADDR_DEPTH",
+  "value": "32'd1",
+  "localparam": true
+ },
+ {
+  "rule": "R6",
+  "kind": "fetch_depth",
+  "path": "cv32e40p_core.if_stage_i.prefetch_buffer_i.prefetch_controller_i",
+  "param": "DEPTH",
+  "value": "2",
+  "localparam": false
+ },
+ {
+  "rule": "R6",
+  "kind": "fetch_depth",
+  "path": "cv32e40p_core.if_stage_i.prefetch_buffer_i.prefetch_controller_i",
+  "param": "FIFO_ADDR_DEPTH",
+  "value": "1",
+  "localparam": false
+ }
+]

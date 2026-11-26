@@ -1,0 +1,116 @@
+[
+ {
+  "rule": "R1",
+  "kind": "generate_bank",
+  "path": "ibex_top.gen_regfile_ff.register_file_i.g_rf_flops[*].rf_reg_q",
+  "entries": 31,
+  "entry_bits": 32,
+  "bits": 992,
+  "reset": true,
+  "lutram_inferable": false,
+  "blockers": [
+   "separate registers in a generate loop, not an array"
+  ]
+ },
+ {
+  "rule": "R3",
+  "kind": "clock_gate",
+  "path": "ibex_top.core_clock_gate_i (prim_clock_gating)"
+ },
+ {
+  "rule": "R4",
+  "kind": "multiplier",
+  "loc": "SourceLocation(134, 17182)",
+  "width": 32
+ },
+ {
+  "rule": "R4",
+  "kind": "multiplier",
+  "loc": "SourceLocation(134, 17210)",
+  "width": 32
+ },
+ {
+  "rule": "R4",
+  "kind": "multiplier",
+  "loc": "SourceLocation(134, 17545)",
+  "width": 32
+ },
+ {
+  "rule": "R4",
+  "kind": "multiplier",
+  "loc": "SourceLocation(134, 17578)",
+  "width": 32
+ },
+ {
+  "rule": "R4",
+  "kind": "multiplier",
+  "loc": "SourceLocation(134, 17921)",
+  "width": 32
+ },
+ {
+  "rule": "R4",
+  "kind": "multiplier",
+  "loc": "SourceLocation(134, 17954)",
+  "width": 32
+ },
+ {
+  "rule": "R4",
+  "kind": "multiplier",
+  "loc": "SourceLocation(134, 18297)",
+  "width": 32
+ },
+ {
+  "rule": "R4",
+  "kind": "multiplier",
+  "loc": "SourceLocation(134, 18330)",
+  "width": 32
+ },
+ {
+  "rule": "R4",
+  "kind": "multiplier",
+  "loc": "SourceLocation(134, 3814)",
+  "width": 32
+ },
+ {
+  "rule": "R4",
+  "kind": "multiplier",
+  "loc": "SourceLocation(134, 4268)",
+  "width": 32
+ },
+ {
+  "rule": "R4",
+  "kind": "multiplier",
+  "loc": "SourceLocation(358, 8804)",
+  "width": 35
+ },
+ {
+  "rule": "R4",
+  "kind": "multiplier",
+  "loc": "SourceLocation(497, 13077)",
+  "width": 32
+ },
+ {
+  "rule": "R6",
+  "kind": "fetch_depth",
+  "path": "ibex_top.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i",
+  "param": "NUM_REQS",
+  "value": "32'd2",
+  "localparam": true
+ },
+ {
+  "rule": "R6",
+  "kind": "fetch_depth",
+  "path": "ibex_top.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i",
+  "param": "NUM_REQS",
+  "value": "32'd2",
+  "localparam": false
+ },
+ {
+  "rule": "R6",
+  "kind": "fetch_depth",
+  "path": "ibex_top.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i",
+  "param": "DEPTH",
+  "value": "32'd3",
+  "localparam": true
+ }
+]

@@ -1,0 +1,27 @@
+Unbounded equivalence proofs of the register-file rewrites (paper, Table V)
+Reproduce: python3 formal/prove_all.py   (Yosys 0.33 SAT-based temporal induction, sv2v 0.0.13)
+
+Property proven for every input sequence of any length: after reset, every register written since reset
+holds the same value in the original and the rewritten register file, and every read returns the same
+data, except a read of a register not written since reset (the original returns 0, the rewrite returns the
+RAM's power-up contents; the RISC-V ISA leaves integer register values after reset unspecified).
+
+design          proof          configuration                         result   deliberate bug (must fail)
+scr1_r1a        prove.ys       SCR1 study configuration              PROVEN   read port 2 uses the port-1 address: counterexample
+cve2_r1c        prove_00.ys    RV32E=0, XInterface=0                 PROVEN   read port B drops an address bit: counterexample
+cve2_r1c        prove_01.ys    RV32E=0, XInterface=1                 PROVEN
+cve2_r1c        prove_11.ys    RV32E=1, XInterface=1                 PROVEN
+cv32e40p_r1b    prove.ys       ADDR_WIDTH=6, FPU=0, 3 read, 2 write  PROVEN   port A wins a same-register write: counterexample
+snitch_r1a      prove.ys       ZeroRegZero=1 (forced R1a rewrite)    PROVEN   register 0 not forced to zero: counterexample
+snitch_r1c      prove.ys       ZeroRegZero=1                         PROVEN   write goes to the neighbouring register: counterexample
+snitch_r1c      prove_z0.ys    ZeroRegZero=0                         PROVEN
+cv32e40x_r1c    prove_0.ys     RV32I (32 registers)                  PROVEN   write goes to the neighbouring register: counterexample
+cv32e40x_r1c    prove_1.ys     RV32E (16 registers)                  PROVEN
+
+Check of the condition: the CVE2 property without "written since reset" fails, so reads of registers not
+written since reset are exactly where the original and the rewrite may differ.
+
+Not proven: the CVE2 latch rewrite (ASIC). Modelling latches with gated clocks in Yosys (clk2fflogic) needs an
+artificial delay per latch; the counterexamples obtained were not reproduced in Xcelium, where the latch
+versions run CoreMark and 16 Embench programs with cycle counts identical to the flip-flop versions
+(xcelium_rtl_check.csv) and pass gate-level CoreMark. They have not been shown to be spurious.

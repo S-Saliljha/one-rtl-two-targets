@@ -1,0 +1,7 @@
+variant,period_ns,library,setup_wns_ns,hold_wns_ns
+pico,2.5,slow.lib 1.08V 125C,-2.762,0.295
+ibex,2.5,slow.lib 1.08V 125C,-2.628,0.41
+hazard3,2.5,slow.lib 1.08V 125C,-2.79,0.327
+cv32e40p,2.5,slow.lib 1.08V 125C,-2.695,0.423
+scr1,2.5,slow.lib 1.08V 125C,-2.815,0.254
+ibex_latch,2.5,slow.lib 1.08V 125C,-2.533,0.439

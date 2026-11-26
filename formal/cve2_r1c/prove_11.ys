@@ -1,0 +1,4 @@
+read_verilog -sv gold.v gate.v miter_11.v
+hierarchy -top miter
+proc; flatten; memory -nomap; memory_map; opt -fast; async2sync; dffunmap; opt_clean
+sat -tempinduct -prove ok 1 -set-init-zero -maxsteps 8 -verify

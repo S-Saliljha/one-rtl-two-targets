@@ -1,0 +1,336 @@
+ibex ideal 1 aha-mont64 ibex +L=1 +I=1
+ibex pipe 3 aha-mont64 ibex +L=3 +I=1
+ibex block 3 aha-mont64 ibex +L=3 +I=3
+ibex pipe 6 aha-mont64 ibex +L=6 +I=1
+ibex block 6 aha-mont64 ibex +L=6 +I=6
+cv32e40p ideal 1 aha-mont64 cv32e40p +L=1 +I=1
+cv32e40p pipe 3 aha-mont64 cv32e40p +L=3 +I=1
+cv32e40p block 3 aha-mont64 cv32e40p +L=3 +I=3
+cv32e40p pipe 6 aha-mont64 cv32e40p +L=6 +I=1
+cv32e40p block 6 aha-mont64 cv32e40p +L=6 +I=6
+scr1 ideal 1 aha-mont64 scr1 +L=1 +I=1
+scr1 pipe 3 aha-mont64 scr1 +L=3 +I=1
+scr1 block 3 aha-mont64 scr1 +L=3 +I=3
+scr1 pipe 6 aha-mont64 scr1 +L=6 +I=1
+scr1 block 6 aha-mont64 scr1 +L=6 +I=6
+hazard3 ideal 1 aha-mont64 hazard3 +ws=0
+pico ideal 1 aha-mont64 pico +ws=0
+hazard3 block 3 aha-mont64 hazard3 +ws=2
+pico block 3 aha-mont64 pico +ws=2
+hazard3 block 6 aha-mont64 hazard3 +ws=5
+pico block 6 aha-mont64 pico +ws=5
+ibex ideal 1 crc32 ibex +L=1 +I=1
+ibex pipe 3 crc32 ibex +L=3 +I=1
+ibex block 3 crc32 ibex +L=3 +I=3
+ibex pipe 6 crc32 ibex +L=6 +I=1
+ibex block 6 crc32 ibex +L=6 +I=6
+cv32e40p ideal 1 crc32 cv32e40p +L=1 +I=1
+cv32e40p pipe 3 crc32 cv32e40p +L=3 +I=1
+cv32e40p block 3 crc32 cv32e40p +L=3 +I=3
+cv32e40p pipe 6 crc32 cv32e40p +L=6 +I=1
+cv32e40p block 6 crc32 cv32e40p +L=6 +I=6
+scr1 ideal 1 crc32 scr1 +L=1 +I=1
+scr1 pipe 3 crc32 scr1 +L=3 +I=1
+scr1 block 3 crc32 scr1 +L=3 +I=3
+scr1 pipe 6 crc32 scr1 +L=6 +I=1
+scr1 block 6 crc32 scr1 +L=6 +I=6
+hazard3 ideal 1 crc32 hazard3 +ws=0
+pico ideal 1 crc32 pico +ws=0
+hazard3 block 3 crc32 hazard3 +ws=2
+pico block 3 crc32 pico +ws=2
+hazard3 block 6 crc32 hazard3 +ws=5
+pico block 6 crc32 pico +ws=5
+ibex ideal 1 edn ibex +L=1 +I=1
+ibex pipe 3 edn ibex +L=3 +I=1
+ibex block 3 edn ibex +L=3 +I=3
+ibex pipe 6 edn ibex +L=6 +I=1
+ibex block 6 edn ibex +L=6 +I=6
+cv32e40p ideal 1 edn cv32e40p +L=1 +I=1
+cv32e40p pipe 3 edn cv32e40p +L=3 +I=1
+cv32e40p block 3 edn cv32e40p +L=3 +I=3
+cv32e40p pipe 6 edn cv32e40p +L=6 +I=1
+cv32e40p block 6 edn cv32e40p +L=6 +I=6
+scr1 ideal 1 edn scr1 +L=1 +I=1
+scr1 pipe 3 edn scr1 +L=3 +I=1
+scr1 block 3 edn scr1 +L=3 +I=3
+scr1 pipe 6 edn scr1 +L=6 +I=1
+scr1 block 6 edn scr1 +L=6 +I=6
+hazard3 ideal 1 edn hazard3 +ws=0
+pico ideal 1 edn pico +ws=0
+hazard3 block 3 edn hazard3 +ws=2
+pico block 3 edn pico +ws=2
+hazard3 block 6 edn hazard3 +ws=5
+pico block 6 edn pico +ws=5
+ibex ideal 1 huffbench ibex +L=1 +I=1
+ibex pipe 3 huffbench ibex +L=3 +I=1
+ibex block 3 huffbench ibex +L=3 +I=3
+ibex pipe 6 huffbench ibex +L=6 +I=1
+ibex block 6 huffbench ibex +L=6 +I=6
+cv32e40p ideal 1 huffbench cv32e40p +L=1 +I=1
+cv32e40p pipe 3 huffbench cv32e40p +L=3 +I=1
+cv32e40p block 3 huffbench cv32e40p +L=3 +I=3
+cv32e40p pipe 6 huffbench cv32e40p +L=6 +I=1
+cv32e40p block 6 huffbench cv32e40p +L=6 +I=6
+scr1 ideal 1 huffbench scr1 +L=1 +I=1
+scr1 pipe 3 huffbench scr1 +L=3 +I=1
+scr1 block 3 huffbench scr1 +L=3 +I=3
+scr1 pipe 6 huffbench scr1 +L=6 +I=1
+scr1 block 6 huffbench scr1 +L=6 +I=6
+hazard3 ideal 1 huffbench hazard3 +ws=0
+pico ideal 1 huffbench pico +ws=0
+hazard3 block 3 huffbench hazard3 +ws=2
+pico block 3 huffbench pico +ws=2
+hazard3 block 6 huffbench hazard3 +ws=5
+pico block 6 huffbench pico +ws=5
+ibex ideal 1 matmult-int ibex +L=1 +I=1
+ibex pipe 3 matmult-int ibex +L=3 +I=1
+ibex block 3 matmult-int ibex +L=3 +I=3
+ibex pipe 6 matmult-int ibex +L=6 +I=1
+ibex block 6 matmult-int ibex +L=6 +I=6
+cv32e40p ideal 1 matmult-int cv32e40p +L=1 +I=1
+cv32e40p pipe 3 matmult-int cv32e40p +L=3 +I=1
+cv32e40p block 3 matmult-int cv32e40p +L=3 +I=3
+cv32e40p pipe 6 matmult-int cv32e40p +L=6 +I=1
+cv32e40p block 6 matmult-int cv32e40p +L=6 +I=6
+scr1 ideal 1 matmult-int scr1 +L=1 +I=1
+scr1 pipe 3 matmult-int scr1 +L=3 +I=1
+scr1 block 3 matmult-int scr1 +L=3 +I=3
+scr1 pipe 6 matmult-int scr1 +L=6 +I=1
+scr1 block 6 matmult-int scr1 +L=6 +I=6
+hazard3 ideal 1 matmult-int hazard3 +ws=0
+pico ideal 1 matmult-int pico +ws=0
+hazard3 block 3 matmult-int hazard3 +ws=2
+pico block 3 matmult-int pico +ws=2
+hazard3 block 6 matmult-int hazard3 +ws=5
+pico block 6 matmult-int pico +ws=5
+ibex ideal 1 md5sum ibex +L=1 +I=1
+ibex pipe 3 md5sum ibex +L=3 +I=1
+ibex block 3 md5sum ibex +L=3 +I=3
+ibex pipe 6 md5sum ibex +L=6 +I=1
+ibex block 6 md5sum ibex +L=6 +I=6
+cv32e40p ideal 1 md5sum cv32e40p +L=1 +I=1
+cv32e40p pipe 3 md5sum cv32e40p +L=3 +I=1
+cv32e40p block 3 md5sum cv32e40p +L=3 +I=3
+cv32e40p pipe 6 md5sum cv32e40p +L=6 +I=1
+cv32e40p block 6 md5sum cv32e40p +L=6 +I=6
+scr1 ideal 1 md5sum scr1 +L=1 +I=1
+scr1 pipe 3 md5sum scr1 +L=3 +I=1
+scr1 block 3 md5sum scr1 +L=3 +I=3
+scr1 pipe 6 md5sum scr1 +L=6 +I=1
+scr1 block 6 md5sum scr1 +L=6 +I=6
+hazard3 ideal 1 md5sum hazard3 +ws=0
+pico ideal 1 md5sum pico +ws=0
+hazard3 block 3 md5sum hazard3 +ws=2
+pico block 3 md5sum pico +ws=2
+hazard3 block 6 md5sum hazard3 +ws=5
+pico block 6 md5sum pico +ws=5
+ibex ideal 1 nettle-aes ibex +L=1 +I=1
+ibex pipe 3 nettle-aes ibex +L=3 +I=1
+ibex block 3 nettle-aes ibex +L=3 +I=3
+ibex pipe 6 nettle-aes ibex +L=6 +I=1
+ibex block 6 nettle-aes ibex +L=6 +I=6
+cv32e40p ideal 1 nettle-aes cv32e40p +L=1 +I=1
+cv32e40p pipe 3 nettle-aes cv32e40p +L=3 +I=1
+cv32e40p block 3 nettle-aes cv32e40p +L=3 +I=3
+cv32e40p pipe 6 nettle-aes cv32e40p +L=6 +I=1
+cv32e40p block 6 nettle-aes cv32e40p +L=6 +I=6
+scr1 ideal 1 nettle-aes scr1 +L=1 +I=1
+scr1 pipe 3 nettle-aes scr1 +L=3 +I=1
+scr1 block 3 nettle-aes scr1 +L=3 +I=3
+scr1 pipe 6 nettle-aes scr1 +L=6 +I=1
+scr1 block 6 nettle-aes scr1 +L=6 +I=6
+hazard3 ideal 1 nettle-aes hazard3 +ws=0
+pico ideal 1 nettle-aes pico +ws=0
+hazard3 block 3 nettle-aes hazard3 +ws=2
+pico block 3 nettle-aes pico +ws=2
+hazard3 block 6 nettle-aes hazard3 +ws=5
+pico block 6 nettle-aes pico +ws=5
+ibex ideal 1 nettle-sha256 ibex +L=1 +I=1
+ibex pipe 3 nettle-sha256 ibex +L=3 +I=1
+ibex block 3 nettle-sha256 ibex +L=3 +I=3
+ibex pipe 6 nettle-sha256 ibex +L=6 +I=1
+ibex block 6 nettle-sha256 ibex +L=6 +I=6
+cv32e40p ideal 1 nettle-sha256 cv32e40p +L=1 +I=1
+cv32e40p pipe 3 nettle-sha256 cv32e40p +L=3 +I=1
+cv32e40p block 3 nettle-sha256 cv32e40p +L=3 +I=3
+cv32e40p pipe 6 nettle-sha256 cv32e40p +L=6 +I=1
+cv32e40p block 6 nettle-sha256 cv32e40p +L=6 +I=6
+scr1 ideal 1 nettle-sha256 scr1 +L=1 +I=1
+scr1 pipe 3 nettle-sha256 scr1 +L=3 +I=1
+scr1 block 3 nettle-sha256 scr1 +L=3 +I=3
+scr1 pipe 6 nettle-sha256 scr1 +L=6 +I=1
+scr1 block 6 nettle-sha256 scr1 +L=6 +I=6
+hazard3 ideal 1 nettle-sha256 hazard3 +ws=0
+pico ideal 1 nettle-sha256 pico +ws=0
+hazard3 block 3 nettle-sha256 hazard3 +ws=2
+pico block 3 nettle-sha256 pico +ws=2
+hazard3 block 6 nettle-sha256 hazard3 +ws=5
+pico block 6 nettle-sha256 pico +ws=5
+ibex ideal 1 nsichneu ibex +L=1 +I=1
+ibex pipe 3 nsichneu ibex +L=3 +I=1
+ibex block 3 nsichneu ibex +L=3 +I=3
+ibex pipe 6 nsichneu ibex +L=6 +I=1
+ibex block 6 nsichneu ibex +L=6 +I=6
+cv32e40p ideal 1 nsichneu cv32e40p +L=1 +I=1
+cv32e40p pipe 3 nsichneu cv32e40p +L=3 +I=1
+cv32e40p block 3 nsichneu cv32e40p +L=3 +I=3
+cv32e40p pipe 6 nsichneu cv32e40p +L=6 +I=1
+cv32e40p block 6 nsichneu cv32e40p +L=6 +I=6
+scr1 ideal 1 nsichneu scr1 +L=1 +I=1
+scr1 pipe 3 nsichneu scr1 +L=3 +I=1
+scr1 block 3 nsichneu scr1 +L=3 +I=3
+scr1 pipe 6 nsichneu scr1 +L=6 +I=1
+scr1 block 6 nsichneu scr1 +L=6 +I=6
+hazard3 ideal 1 nsichneu hazard3 +ws=0
+pico ideal 1 nsichneu pico +ws=0
+hazard3 block 3 nsichneu hazard3 +ws=2
+pico block 3 nsichneu pico +ws=2
+hazard3 block 6 nsichneu hazard3 +ws=5
+pico block 6 nsichneu pico +ws=5
+ibex ideal 1 picojpeg ibex +L=1 +I=1
+ibex pipe 3 picojpeg ibex +L=3 +I=1
+ibex block 3 picojpeg ibex +L=3 +I=3
+ibex pipe 6 picojpeg ibex +L=6 +I=1
+ibex block 6 picojpeg ibex +L=6 +I=6
+cv32e40p ideal 1 picojpeg cv32e40p +L=1 +I=1
+cv32e40p pipe 3 picojpeg cv32e40p +L=3 +I=1
+cv32e40p block 3 picojpeg cv32e40p +L=3 +I=3
+cv32e40p pipe 6 picojpeg cv32e40p +L=6 +I=1
+cv32e40p block 6 picojpeg cv32e40p +L=6 +I=6
+scr1 ideal 1 picojpeg scr1 +L=1 +I=1
+scr1 pipe 3 picojpeg scr1 +L=3 +I=1
+scr1 block 3 picojpeg scr1 +L=3 +I=3
+scr1 pipe 6 picojpeg scr1 +L=6 +I=1
+scr1 block 6 picojpeg scr1 +L=6 +I=6
+hazard3 ideal 1 picojpeg hazard3 +ws=0
+pico ideal 1 picojpeg pico +ws=0
+hazard3 block 3 picojpeg hazard3 +ws=2
+pico block 3 picojpeg pico +ws=2
+hazard3 block 6 picojpeg hazard3 +ws=5
+pico block 6 picojpeg pico +ws=5
+ibex ideal 1 qrduino ibex +L=1 +I=1
+ibex pipe 3 qrduino ibex +L=3 +I=1
+ibex block 3 qrduino ibex +L=3 +I=3
+ibex pipe 6 qrduino ibex +L=6 +I=1
+ibex block 6 qrduino ibex +L=6 +I=6
+cv32e40p ideal 1 qrduino cv32e40p +L=1 +I=1
+cv32e40p pipe 3 qrduino cv32e40p +L=3 +I=1
+cv32e40p block 3 qrduino cv32e40p +L=3 +I=3
+cv32e40p pipe 6 qrduino cv32e40p +L=6 +I=1
+cv32e40p block 6 qrduino cv32e40p +L=6 +I=6
+scr1 ideal 1 qrduino scr1 +L=1 +I=1
+scr1 pipe 3 qrduino scr1 +L=3 +I=1
+scr1 block 3 qrduino scr1 +L=3 +I=3
+scr1 pipe 6 qrduino scr1 +L=6 +I=1
+scr1 block 6 qrduino scr1 +L=6 +I=6
+hazard3 ideal 1 qrduino hazard3 +ws=0
+pico ideal 1 qrduino pico +ws=0
+hazard3 block 3 qrduino hazard3 +ws=2
+pico block 3 qrduino pico +ws=2
+hazard3 block 6 qrduino hazard3 +ws=5
+pico block 6 qrduino pico +ws=5
+ibex ideal 1 sglib-combined ibex +L=1 +I=1
+ibex pipe 3 sglib-combined ibex +L=3 +I=1
+ibex block 3 sglib-combined ibex +L=3 +I=3
+ibex pipe 6 sglib-combined ibex +L=6 +I=1
+ibex block 6 sglib-combined ibex +L=6 +I=6
+cv32e40p ideal 1 sglib-combined cv32e40p +L=1 +I=1
+cv32e40p pipe 3 sglib-combined cv32e40p +L=3 +I=1
+cv32e40p block 3 sglib-combined cv32e40p +L=3 +I=3
+cv32e40p pipe 6 sglib-combined cv32e40p +L=6 +I=1
+cv32e40p block 6 sglib-combined cv32e40p +L=6 +I=6
+scr1 ideal 1 sglib-combined scr1 +L=1 +I=1
+scr1 pipe 3 sglib-combined scr1 +L=3 +I=1
+scr1 block 3 sglib-combined scr1 +L=3 +I=3
+scr1 pipe 6 sglib-combined scr1 +L=6 +I=1
+scr1 block 6 sglib-combined scr1 +L=6 +I=6
+hazard3 ideal 1 sglib-combined hazard3 +ws=0
+pico ideal 1 sglib-combined pico +ws=0
+hazard3 block 3 sglib-combined hazard3 +ws=2
+pico block 3 sglib-combined pico +ws=2
+hazard3 block 6 sglib-combined hazard3 +ws=5
+pico block 6 sglib-combined pico +ws=5
+ibex ideal 1 slre ibex +L=1 +I=1
+ibex pipe 3 slre ibex +L=3 +I=1
+ibex block 3 slre ibex +L=3 +I=3
+ibex pipe 6 slre ibex +L=6 +I=1
+ibex block 6 slre ibex +L=6 +I=6
+cv32e40p ideal 1 slre cv32e40p +L=1 +I=1
+cv32e40p pipe 3 slre cv32e40p +L=3 +I=1
+cv32e40p block 3 slre cv32e40p +L=3 +I=3
+cv32e40p pipe 6 slre cv32e40p +L=6 +I=1
+cv32e40p block 6 slre cv32e40p +L=6 +I=6
+scr1 ideal 1 slre scr1 +L=1 +I=1
+scr1 pipe 3 slre scr1 +L=3 +I=1
+scr1 block 3 slre scr1 +L=3 +I=3
+scr1 pipe 6 slre scr1 +L=6 +I=1
+scr1 block 6 slre scr1 +L=6 +I=6
+hazard3 ideal 1 slre hazard3 +ws=0
+pico ideal 1 slre pico +ws=0
+hazard3 block 3 slre hazard3 +ws=2
+pico block 3 slre pico +ws=2
+hazard3 block 6 slre hazard3 +ws=5
+pico block 6 slre pico +ws=5
+ibex ideal 1 statemate ibex +L=1 +I=1
+ibex pipe 3 statemate ibex +L=3 +I=1
+ibex block 3 statemate ibex +L=3 +I=3
+ibex pipe 6 statemate ibex +L=6 +I=1
+ibex block 6 statemate ibex +L=6 +I=6
+cv32e40p ideal 1 statemate cv32e40p +L=1 +I=1
+cv32e40p pipe 3 statemate cv32e40p +L=3 +I=1
+cv32e40p block 3 statemate cv32e40p +L=3 +I=3
+cv32e40p pipe 6 statemate cv32e40p +L=6 +I=1
+cv32e40p block 6 statemate cv32e40p +L=6 +I=6
+scr1 ideal 1 statemate scr1 +L=1 +I=1
+scr1 pipe 3 statemate scr1 +L=3 +I=1
+scr1 block 3 statemate scr1 +L=3 +I=3
+scr1 pipe 6 statemate scr1 +L=6 +I=1
+scr1 block 6 statemate scr1 +L=6 +I=6
+hazard3 ideal 1 statemate hazard3 +ws=0
+pico ideal 1 statemate pico +ws=0
+hazard3 block 3 statemate hazard3 +ws=2
+pico block 3 statemate pico +ws=2
+hazard3 block 6 statemate hazard3 +ws=5
+pico block 6 statemate pico +ws=5
+ibex ideal 1 tarfind ibex +L=1 +I=1
+ibex pipe 3 tarfind ibex +L=3 +I=1
+ibex block 3 tarfind ibex +L=3 +I=3
+ibex pipe 6 tarfind ibex +L=6 +I=1
+ibex block 6 tarfind ibex +L=6 +I=6
+cv32e40p ideal 1 tarfind cv32e40p +L=1 +I=1
+cv32e40p pipe 3 tarfind cv32e40p +L=3 +I=1
+cv32e40p block 3 tarfind cv32e40p +L=3 +I=3
+cv32e40p pipe 6 tarfind cv32e40p +L=6 +I=1
+cv32e40p block 6 tarfind cv32e40p +L=6 +I=6
+scr1 ideal 1 tarfind scr1 +L=1 +I=1
+scr1 pipe 3 tarfind scr1 +L=3 +I=1
+scr1 block 3 tarfind scr1 +L=3 +I=3
+scr1 pipe 6 tarfind scr1 +L=6 +I=1
+scr1 block 6 tarfind scr1 +L=6 +I=6
+hazard3 ideal 1 tarfind hazard3 +ws=0
+pico ideal 1 tarfind pico +ws=0
+hazard3 block 3 tarfind hazard3 +ws=2
+pico block 3 tarfind pico +ws=2
+hazard3 block 6 tarfind hazard3 +ws=5
+pico block 6 tarfind pico +ws=5
+ibex ideal 1 ud ibex +L=1 +I=1
+ibex pipe 3 ud ibex +L=3 +I=1
+ibex block 3 ud ibex +L=3 +I=3
+ibex pipe 6 ud ibex +L=6 +I=1
+ibex block 6 ud ibex +L=6 +I=6
+cv32e40p ideal 1 ud cv32e40p +L=1 +I=1
+cv32e40p pipe 3 ud cv32e40p +L=3 +I=1
+cv32e40p block 3 ud cv32e40p +L=3 +I=3
+cv32e40p pipe 6 ud cv32e40p +L=6 +I=1
+cv32e40p block 6 ud cv32e40p +L=6 +I=6
+scr1 ideal 1 ud scr1 +L=1 +I=1
+scr1 pipe 3 ud scr1 +L=3 +I=1
+scr1 block 3 ud scr1 +L=3 +I=3
+scr1 pipe 6 ud scr1 +L=6 +I=1
+scr1 block 6 ud scr1 +L=6 +I=6
+hazard3 ideal 1 ud hazard3 +ws=0
+pico ideal 1 ud pico +ws=0
+hazard3 block 3 ud hazard3 +ws=2
+pico block 3 ud pico +ws=2
+hazard3 block 6 ud hazard3 +ws=5
+pico block 6 ud pico +ws=5

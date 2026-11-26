@@ -1,0 +1,22 @@
+core,rf_version,period_ns,fmax_mhz,luts,lut_as_mem,ffs_or_latches,dyn_power_mw_vectorless,note
+ibex,flipflop,20.0,52.6,2950,0,1894,16,
+ibex,flipflop,14.4,65.9,3030,0,1910,23,
+ibex,lutram(fpgarf),13.4,68.9,2635,44,921,19,
+ibex,latch,20.0,46.1,3007,0,1960,34,misses 50 MHz
+ibex,latch,14.4,51.0,3161,0,1968,41,
+ibex,latch_gcc,20.0,38.1,3053,0,1927,16,
+ibex,latch_gcc,14.4,46.5,3090,0,1927,24,
+cve2,flipflop,20.0,51.0,3263,0,2318,18,
+cve2,flipflop_gcc,14.4,65.5,3529,0,2321,29,
+cve2,lutram(auto),20.0,51.4,2834,44,1326,14,
+cve2,latch,20.0,47.6,3359,0,2386,38,misses 50 MHz
+cve2,latch,14.4,48.0,3553,0,2389,49,
+cve2,latch_gcc,20.0,33.8,3555,0,2353,20,
+cve2,latch_gcc,14.4,40.2,3650,0,2353,28,
+cv32e40p,flipflop,20.0,52.6,4193,0,2106,14,
+cv32e40p,flipflop,13.8,67.3,4496,0,2132,22,
+cv32e40p,lutram(lvt),20.0,51.4,3286,88,1146,,
+cv32e40p,latch,20.0,43.7,4298,0,2241,26,misses 50 MHz
+cv32e40p,latch,13.8,45.0,4371,0,2241,38,
+cv32e40p,latch_gcc,20.0,43.6,4284,0,2208,12,
+cv32e40p,latch_gcc,13.8,49.6,4365,0,2208,17,

@@ -1,0 +1,17 @@
+[
+ {
+  "rule": "R1",
+  "kind": "array",
+  "path": "serv_rf_top.rf_ram.memory",
+  "entries": 576,
+  "entry_bits": 2,
+  "bits": 1152,
+  "decl": "unpacked",
+  "reset": false,
+  "async_reset": false,
+  "write_blocks": 1,
+  "lutram_inferable": true,
+  "blockers": [],
+  "decl_loc": "SourceLocation(19, 546)"
+ }
+]

@@ -1,0 +1,17 @@
+[
+ {
+  "rule": "R1",
+  "kind": "array",
+  "path": "rvx_core.integer_file",
+  "entries": 31,
+  "entry_bits": 32,
+  "bits": 992,
+  "decl": "unpacked",
+  "reset": false,
+  "async_reset": false,
+  "write_blocks": 1,
+  "lutram_inferable": true,
+  "blockers": [],
+  "decl_loc": "SourceLocation(2, 9651)"
+ }
+]

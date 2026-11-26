@@ -1,0 +1,17 @@
+[
+ {
+  "rule": "R1",
+  "kind": "array",
+  "path": "picorv32.cpuregs",
+  "entries": 32,
+  "entry_bits": 32,
+  "bits": 1024,
+  "decl": "unpacked",
+  "reset": false,
+  "async_reset": false,
+  "write_blocks": 1,
+  "lutram_inferable": true,
+  "blockers": [],
+  "decl_loc": "SourceLocation(2, 6155)"
+ }
+]

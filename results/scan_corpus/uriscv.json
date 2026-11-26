@@ -1,0 +1,21 @@
+[
+ {
+  "rule": "R1",
+  "kind": "named_bank",
+  "path": "riscv_core.u_issue.u_regfile.REGFILE.reg_r#_q",
+  "entries": 31,
+  "entry_bits": 32,
+  "bits": 992,
+  "reset": true,
+  "lutram_inferable": false,
+  "blockers": [
+   "separately named registers, not an array"
+  ]
+ },
+ {
+  "rule": "R4",
+  "kind": "multiplier",
+  "loc": "SourceLocation(519, 4905)",
+  "width": 65
+ }
+]

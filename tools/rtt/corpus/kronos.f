@@ -1,0 +1,13 @@
+@TP@/kronos/rtl/core/kronos_types.sv
+@TP@/kronos/rtl/core/kronos_EX.sv
+@TP@/kronos/rtl/core/kronos_ID.sv
+@TP@/kronos/rtl/core/kronos_IF.sv
+@TP@/kronos/rtl/core/kronos_RF.sv
+@TP@/kronos/rtl/core/kronos_agu.sv
+@TP@/kronos/rtl/core/kronos_alu.sv
+@TP@/kronos/rtl/core/kronos_branch.sv
+@TP@/kronos/rtl/core/kronos_core.sv
+@TP@/kronos/rtl/core/kronos_counter64.sv
+@TP@/kronos/rtl/core/kronos_csr.sv
+@TP@/kronos/rtl/core/kronos_hcu.sv
+@TP@/kronos/rtl/core/kronos_lsu.sv

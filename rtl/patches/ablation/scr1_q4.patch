@@ -1,0 +1,11 @@
+--- a/scr1_pipe_ifu.sv
++++ b/scr1_pipe_ifu.sv
+@@ -74,7 +74,7 @@
+ // Local parameters declaration
+ //------------------------------------------------------------------------------
+ 
+-localparam SCR1_IFU_Q_SIZE_WORD     = 2;
++localparam SCR1_IFU_Q_SIZE_WORD     = 4;
+ localparam SCR1_IFU_Q_SIZE_HALF     = SCR1_IFU_Q_SIZE_WORD * 2;
+ localparam SCR1_TXN_CNT_W           = 3;
+ 

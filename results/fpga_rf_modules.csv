@@ -1,0 +1,6 @@
+module,version,period_ns,fmax_mhz,luts,lut_as_mem,ffs,dyn_power_mw_vectorless
+snitch_regfile(32x32 3R1W),original,4.0,154.7,896,0,992,35
+snitch_regfile(32x32 3R1W),r1c_general,4.0,171.2,163,66,0,4
+snitch_regfile(32x32 3R1W),authors_fpga,4.0,,,,,(no row returned)
+cv32e40x_register_file(32x32 2R1W),original,4.0,155.4,608,0,994,33
+cv32e40x_register_file(32x32 2R1W),r1c_general,4.0,175.6,109,44,0,3

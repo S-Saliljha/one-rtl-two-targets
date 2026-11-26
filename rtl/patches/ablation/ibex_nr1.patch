@@ -1,0 +1,11 @@
+--- a/ibex_prefetch_buffer.sv
++++ b/ibex_prefetch_buffer.sv
+@@ -39,7 +39,7 @@
+   output logic        busy_o
+ );
+ 
+-  localparam int unsigned NUM_REQS  = 2;
++  localparam int unsigned NUM_REQS  = 1;
+ 
+   logic                valid_new_req, valid_req;
+   logic                valid_req_d, valid_req_q;

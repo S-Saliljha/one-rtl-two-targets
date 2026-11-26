@@ -1,0 +1,4 @@
+core,rf_source,area_ff_um2,area_latch_um2,area_change_pct,act_power_ff_mw,act_power_latch_mw,energy_change_pct,setup_wns_latch_ns,rtl_check_17_programs,gl_coremark_crc
+ibex,authors,36082,31398,-13.0,14.70,8.69,-40.9,0.000,identical,pass
+cve2,rewrite_tool(rtfix_rf_latch),44794,40491,-9.6,17.85,11.91,-33.3,0.000,identical,pass
+cv32e40p,authors(1-char fix: mem[0] <=),46152,51644,+11.9,15.39,10.95,-28.8,-0.055 (latch->instr_addr_o output path),identical,pass

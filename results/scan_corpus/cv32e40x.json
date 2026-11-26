@@ -1,0 +1,79 @@
+[
+ {
+  "rule": "R1",
+  "kind": "array",
+  "path": "cv32e40x_core.cs_registers_i.mhpmcounter_q",
+  "entries": 32,
+  "entry_bits": 64,
+  "bits": 2048,
+  "decl": "packed",
+  "reset": true,
+  "async_reset": true,
+  "write_blocks": 3,
+  "lutram_inferable": false,
+  "blockers": [
+   "declared as a packed vector",
+   "reset in the write block",
+   "written from 3 separate always blocks (one per entry)",
+   "written with constant indices only"
+  ],
+  "decl_loc": "SourceLocation(38, 12980)"
+ },
+ {
+  "rule": "R1",
+  "kind": "array",
+  "path": "cv32e40x_core.cs_registers_i.mhpmevent_q",
+  "entries": 32,
+  "entry_bits": 32,
+  "bits": 1024,
+  "decl": "packed",
+  "reset": true,
+  "async_reset": true,
+  "write_blocks": 1,
+  "lutram_inferable": false,
+  "blockers": [
+   "declared as a packed vector",
+   "reset in the write block",
+   "written with constant indices only"
+  ],
+  "decl_loc": "SourceLocation(38, 13431)"
+ },
+ {
+  "rule": "R1",
+  "kind": "array",
+  "path": "cv32e40x_core.register_file_wrapper_i.register_file_i.mem",
+  "entries": 32,
+  "entry_bits": 32,
+  "bits": 1024,
+  "decl": "unpacked",
+  "reset": true,
+  "async_reset": true,
+  "write_blocks": 32,
+  "lutram_inferable": false,
+  "blockers": [
+   "reset in the write block",
+   "written from 32 separate always blocks (one per entry)",
+   "written with constant indices only"
+  ],
+  "decl_loc": "SourceLocation(52, 3031)"
+ },
+ {
+  "rule": "R3",
+  "kind": "clock_gate",
+  "path": "cv32e40x_core.sleep_unit_i.core_clock_gate_i (cv32e40x_clock_gate)"
+ },
+ {
+  "rule": "R4",
+  "kind": "multiplier",
+  "loc": "SourceLocation(3, 7086)",
+  "width": 34
+ },
+ {
+  "rule": "R6",
+  "kind": "fetch_depth",
+  "path": "cv32e40x_core.if_stage_i.prefetch_unit_i",
+  "param": "ALBUF_DEPTH",
+  "value": "32'd3",
+  "localparam": false
+ }
+]

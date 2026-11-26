@@ -1,0 +1,18 @@
+# name	source	top	main register file (for the record)
+pico	bundle:pico	picorv32	cpuregs array, LUT-RAM ready
+ibex	bundle:ibex	ibex_top	generate bank of flip-flops (RegFileFF)
+hazard3	bundle:hazard3	hazard3_core	array, LUT-RAM ready
+cv32e40p	bundle:cv32e40p	cv32e40p_core	per-entry array, two write ports
+scr1	bundle:scr1	scr1_syn_top	packed array with reset
+cve2	bundle:cve2	cve2_top	per-entry flip-flops with reset
+serv	flist:serv.f	serv_rf_top	bit-serial RAM
+cv32e40x	flist:cv32e40x.f	cv32e40x_core	per-entry array with reset
+cv32e40s	flist:cv32e40s.f	cv32e40s_core	per-entry array, ECC reset value
+darkriscv	flist:darkriscv.f	darkriscv	array, LUT-RAM ready
+biriscv	flist:biriscv.f	riscv_core	31 separately named registers
+uriscv	flist:uriscv.f	riscv_core	31 separately named registers
+kronos	flist:kronos.f	kronos_core	array, LUT-RAM ready
+steel	flist:steel.f	rvx_core	array, LUT-RAM ready
+snitch	flist:snitch.f	snitch	packed array written in for loops
+cva5	flist:cva5.f	cva5	FPGA-native LUT-RAM banks
+veer_el2	flist:veer_el2.f	el2_veer	generate bank of library flip-flop cells

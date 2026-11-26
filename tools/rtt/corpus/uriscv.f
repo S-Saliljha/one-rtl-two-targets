@@ -1,0 +1,16 @@
++incdir+@TP@/uriscv/core/riscv
+@TP@/uriscv/core/riscv/riscv_alu.v
+@TP@/uriscv/core/riscv/riscv_core.v
+@TP@/uriscv/core/riscv/riscv_csr.v
+@TP@/uriscv/core/riscv/riscv_csr_regfile.v
+@TP@/uriscv/core/riscv/riscv_decode.v
+@TP@/uriscv/core/riscv/riscv_decoder.v
+@TP@/uriscv/core/riscv/riscv_divider.v
+@TP@/uriscv/core/riscv/riscv_exec.v
+@TP@/uriscv/core/riscv/riscv_fetch.v
+@TP@/uriscv/core/riscv/riscv_issue.v
+@TP@/uriscv/core/riscv/riscv_lsu.v
+@TP@/uriscv/core/riscv/riscv_mmu.v
+@TP@/uriscv/core/riscv/riscv_multiplier.v
+@TP@/uriscv/core/riscv/riscv_pipe_ctrl.v
+@TP@/uriscv/core/riscv/riscv_regfile.v
